@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Community Ration Club",
+    "slug": "community-ration-club",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {"backgroundColor":"#F4F7F1"},
+    "android": {"package":"in.communityrationclub.app"},
+    "ios": {"bundleIdentifier":"in.communityrationclub.app"},
+    "extra": {"eas": {"projectId": "replace-with-your-eas-project-id"}}
+  }
+}
